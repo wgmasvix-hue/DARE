@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dare.co.zw/sitemap.xml
